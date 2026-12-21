@@ -21,3 +21,17 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Local environment files and credentials — never commit secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.secrets/
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
