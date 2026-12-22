@@ -1,6 +1,6 @@
 # Dashboard Finanças
 
-**Versão 2.2.0 · atualizado em 07/11/2026**
+**Versão 2.2.0 · documentação revisada em 22/12/2026**
 
 ## Recursos da versão atual
 
@@ -69,3 +69,8 @@ No TurnoExtra: Configurações → Transferir recebimentos para o Dashboard. No 
 ## Conferência do TurnoExtra (2.2.0)
 
 Importe o arquivo completo versão 2 exportado pelo TurnoExtra atualizado. A prévia lista receitas do Dashboard que não constam no arquivo, inclusive quando ele está vazio. Isso não comprova remoção: confira o aparelho de origem e a data da exportação. Não há exclusão automática nem sincronização. Arquivos versão 1 continuam importáveis, mas não geram inferência de ausências. Alterações permanecem desmarcadas para revisão.
+
+
+## Manutenção de segurança — 21/12/2026
+
+As regras do repositório foram reforçadas para ignorar arquivos locais de ambiente e credenciais, com deduplicação das regras correspondentes. O deploy estático no Render foi concluído com status `live`. Esta manutenção não altera dados armazenados localmente nem muda a versão funcional do produto.
